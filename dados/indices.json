@@ -70,17 +70,17 @@
     "Observacao": "Indicador exploratório de diversidade taxonômica operacional; não equivale à diversidade de espécies em sentido estrito."
   },
   {
-    "Cultura": "Tomate industrial",
-    "N_abundancia": 64,
-    "S_riqueza_UTOs": 27,
-    "Shannon_H": 3.003,
-    "Simpson_D": 0.068,
-    "Simpson_1_D": 0.932,
-    "Simpson_reciproco": 14.73,
-    "Pielou_J": 0.911,
-    "Margalef_DMg": 6.25,
-    "Menhinick": 3.38,
-    "Berger_Parker_d": 0.172,
-    "Observacao": "Indicador exploratório de diversidade taxonômica operacional; não equivale à diversidade de espécies em sentido estrito."
+  "Cultura": "Tomate industrial",
+  "N_abundancia": 63,
+  "S_riqueza_UTOs": 26,
+  "Shannon_H": 2.969,
+  "Simpson_D": 0.070,
+  "Simpson_1_D": 0.930,
+  "Simpson_reciproco": 14.33,
+  "Pielou_J": 0.911,
+  "Margalef_DMg": 6.03,
+  "Menhinick": 3.28,
+  "Berger_Parker_d": 0.175,
+  "Observacao": "Indicador exploratório de diversidade taxonômica operacional; não equivale à diversidade de espécies em sentido estrito."
   }
 ]
