@@ -6,7 +6,7 @@ Primeira versão funcional do site **BioBanco Digital de Organismos Não Alvo em
 - `index.html`
 - `style.css`
 - `app.js`
-- `dados/registros.json` — 307 registros
+- `dados/registros.json` — 306 registros
 - `dados/culturas.json`
 - `dados/indices.json`
 
