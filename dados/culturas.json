@@ -57,12 +57,11 @@
   {
     "cultura": "Tomate industrial",
     "slug": "tomate",
-    "total": 64,
+    "total": 63,
     "categorias": {
       "Predador": 23,
       "Indeterminado": 15,
       "Parasitoide": 22,
-      "Fitófago": 1,
       "Polinizador": 2,
       "Outro": 1
     }
